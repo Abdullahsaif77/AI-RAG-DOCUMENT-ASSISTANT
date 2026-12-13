@@ -1,0 +1,25 @@
+# Python runtime artifacts
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# RAG artifacts (generated at runtime)
+chroma_db/
+uploads/
+
+# Environment
+.env
+.env.*
+
+# Node (for when the frontend lands here)
+node_modules/
+dist/
+build/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
