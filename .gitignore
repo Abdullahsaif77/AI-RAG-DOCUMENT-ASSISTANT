@@ -1,24 +1,24 @@
-# Python runtime artifacts
+# ---- Backend / Python ----
 __pycache__/
 *.pyc
 *.pyo
 .venv/
 venv/
 
-# RAG artifacts (generated at runtime)
+# ---- RAG artifacts ----
 chroma_db/
 uploads/
 
-# Environment
+# ---- Environment ----
 .env
 .env.*
 
-# Node (for when the frontend lands here)
+# ---- Frontend / Node ----
 node_modules/
 dist/
 build/
 
-# IDE / OS
+# ---- IDE / OS ----
 .vscode/
 .idea/
 .DS_Store
